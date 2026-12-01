@@ -20,7 +20,7 @@ jobs:
         run: make fmt-check
       - name: go vet
         run: make vet
-      - uses: golangci/golangci-lint-action@v8
+      - uses: golangci/golangci-lint-action@v9
         with: { version: v2.15.0 }
 
   test:
